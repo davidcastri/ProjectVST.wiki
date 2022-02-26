@@ -2,5 +2,5 @@ En el presente documento se presentan los procesos realizados en la construcció
 
 * [Diccionario de Datos](https://github.com/davidcastri/ProjectVST/wiki/1.-Diccionario-de-Datos)
 * [Modelado de Datos](https://github.com/davidcastri/ProjectVST/wiki/2.-Modelado-de-Datos)
-* [Análisis descriptivo](https://github.com/davidcastri/ProjectVST/wiki/3.-Análisis-Descriptivo)
+* [Análisis Descriptivo](https://github.com/davidcastri/ProjectVST/wiki/3.-Análisis-Descriptivo)
 * [Publicación y Mantenimiento](https://github.com/davidcastri/ProjectVST/wiki/4.-Publicación-y-mantenimiento)
